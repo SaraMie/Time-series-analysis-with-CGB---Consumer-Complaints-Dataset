@@ -24,7 +24,7 @@ spike and the 2021 to 2022 drop (policy, reporting, or product changes).
 
 ### Q2: Is one issue growing faster than the others?
 
-**Answer:** Yes—the fastest-growing issue shifts depending on your starting baseline. From 2015 onward, "Unwanted calls" dominated both total volume and early growth (shaping the overall 2018 peak and 2023 dip), though its growth has since slowed. When re-indexed to 2019, "Unknown" is the fastest-growing category—climbing to 18.38% of YoY growth in 2020—while "Unwanted calls" has fallen relative to its 2019 level.
+**Answer:** Yes—the fastest-growing issue shifts depending on your starting baseline. From 2015 onward, "Unwanted calls" dominated both total volume and early growth (shaping the overall 2018 peak and 2023 dip), though its growth has since slowed. When re-indexed to 2019, "Unknown" is the fastest-growing category—climbing to 18.38% of YoY growth in 2020—while "Unwanted calls" has fallen relative to its 2019 level. 
 **Caveat:**  "Unknown" may be missing labels
 
 **So what:** decompose the "Unwanted calls" and find pattern for those "Unknown" issues . Investigating those will narrow what the the exact issue we should deal with
@@ -109,12 +109,7 @@ I split monthly complaints into trend, seasonal and leftover parts using classic
 
 ![trend](/screenshots/trend.png)
 
-Overall the trend fell 27% from 2015 to 2025
-As can be seen from the trend line chart, the trend changed in 4 phases: 
-up by 137k complaints in period 2015 to 2018 
-downward by 122k in period 2018 to 2023
-little up by 27k in a year 2024
-in the end go down by 62k complaints 
+Complaints rise from 92K in 2015 to a peak of 229K in 2018, then decline, with a small rebound in 2024 and a low of 72K in 2025.
 
 ## Season
 ---
@@ -196,7 +191,7 @@ so for make it comparable I aggregate timeline to the years, and use Indexing ch
 > obviously “Unwanted calls” complaints are in the lead
 > 
 > we can notice the peaks is same as the trend 2018 rise and 2023 dip, that means trend is totally affected
-> 
+> then "Unknown" and "Availability"
 
 ### YoY
 
@@ -217,7 +212,7 @@ May I the big grew of 2016 is recording the "Robocalls" and "Telemark" as "Unwan
 **Query:** [indexing_chart](/sql/Indexing%20the%20yearly%20ts_issue.sql)
 > Note: uncomment the command: `where YEAR(month) >=2019` comment for 2015 as base year
 
-the lead took by “Unknown” based on values of 2019, means there’re complaining growth in this issue from 2019
+the lead took by “Unknown” based on values of 2019, means there’re complaining growth in this issue from 2019, next was "Availability" .   
 
 “Unwanted Calls” falls too much comparing to its 2019 value but still in the lead
 
